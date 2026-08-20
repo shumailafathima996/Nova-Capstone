@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova — Curated Everyday Goods</title>
+  <meta name="description" content="Nova is a modular, client-side e-commerce catalog with routing, cart persistence, and a live product API — a capstone web development project.">
+  <meta name="theme-color" content="#fafaf8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fakestoreapi.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" data-link class="brand">NOVA</a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="/" data-link>Shop</a>
+        <a href="/cart" data-link class="cart-link">
+          Cart
+          <span id="cart-badge" class="cart-badge" aria-live="polite">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Nova is a demo storefront built for a capstone project. Products and prices come from a public test API — no real purchases are made.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
